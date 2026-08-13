@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crud completo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+<body class="bg-light">
+
+
+
+    <main class="container py-5">
+
+           <section class="text-center mb-5">
+            <h1 class="fw-bold">Prestamos de equipos audiovisuales</h1>
+            <p class="text-muted">
+               Crud completo
+            </p>
+        </section>
+         <div class="card-header text-center bg-warning text-white">
+                <h1 class=" mb-0">Agregar solicitantes</h2>
+            </div>
+
+          <div class="card-body px-4 pt-3 pb-5 border">
+            
+                <form id="formPrestamos">
+                    
+                    <input type="hidden" id="idPrestamos">
+
+                    <div class="form-group my-3">
+                        <label for="txtSolicitante" class="form-label">Soliciante</label>
+
+                        <input type="text" id="txtSolicitante" class="form-control" required>
+                    </div>
+
+                     <div class="form-group my-3">
+                        <label for="txtEquipo" class="form-label">Equipo</label>
+                        <select id="txtEquipo" class="form-control" required>
+                            <option value="">Selecciona su tipo de equipo</option>
+                            <option value="proyector">proyector</option>
+                            <option value="bocina">bocina</option>
+                            <option value="camara">camara</option>
+                         
+                        </select>
+                    </div>
+
+                    <div class="form-group my-3">
+                        <label for="txtFecha" class="form-label">Fecha del prestamo</label>
+                        <input type="date"  id="txtFecha" class="form-control" required>
+                    </div>
+
+                    <div class="form-group my-3">
+                        <label for="txtEstado" class="form-label">Estado</label>
+                        <input type="text"  id="txtEstado" class="form-control" required>
+                    </div>
+
+                    <div class="form-group my-3">
+                    <button type="submit" id="btnGuardar" class="btn btn-warning mt-3">Guardar Registro</button>
+                    <button id="btnCancelar" class="btn btn-secondary d-none">Cancelar</button>
+                    </div>
+                
+                </form>
+            </div>
+
+            <section class="card shadow-sm mt-4 p-3 text-center ">
+               <div class="card-header bg-dark text-white">
+                <h2 class="h5 mb-0">Lista de prestamos</h2>
+            </div>
+
+            <div class="card-body">
+
+                <div id="mensaje" class="alert d-none" role="alert"></div>
+
+                <div class="p-0  rounded p-3">
+                    <table class="table table-responsive table-hover w-100">
+                        <thead class="table-dark">
+                            <th>ID</th>
+                            <th>Soliciante</th>
+                            <th>Equipo</th>
+                            <th>Fecha</th>
+                            <th>Estado</th>
+                            <th>Opciones</th>
+                        </thead>
+                       <tbody id="tablaPrestamos">
+                             <td colspan="5">Cargando...</td>
+                       </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+    
+    </main>
+    <!-- js bootstrap -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+<script type="module" src="js/controllers/indexController.js"></script>
+
+</body>
+</html>
